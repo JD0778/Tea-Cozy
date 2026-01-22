@@ -1,0 +1,27 @@
+.navLinks{
+    display: flex;
+    gap: 20px;
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    text-decoration: underline;
+}
+
+.navContainer{
+    display:flex;
+    justify-content: space-between;
+    border-bottom:1px solid seashell;
+    height:69px;
+}
+
+.logo{
+    height:50px;
+}
+
+.a:link{
+    color:seashell
+}
+
+.a:visited{
+    color:seashell
+}

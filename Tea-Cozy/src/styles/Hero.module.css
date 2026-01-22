@@ -1,0 +1,34 @@
+.banner{
+    background-color: black;
+    width:1200px;
+    position:absolute;
+}
+
+.background{
+    height:700px;
+    width:1200px;
+}
+
+@media (max-width: 1250px){
+    
+    .background{
+        width:100%;
+        height:100%;
+    }
+    .banner{
+        width:100%;
+        font-size: 12px;
+    }
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    position: relative;
+    color: white;
+    text-align: center;
+    
+
+}
